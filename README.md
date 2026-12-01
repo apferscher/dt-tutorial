@@ -23,3 +23,4 @@ The paper can be found here. **TODO: insert link after publication**
 * [Exercise 10: Defect Queries](exercise_10.md)
 
 ### Section 6:
+* [Exercise 11: Reflection](exercise_11.md)
