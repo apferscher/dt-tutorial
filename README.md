@@ -6,4 +6,12 @@ The paper can be found here. **TODO: insert link after publication**
 
 ## Solutions to Exercises
 
+### Section 3:
 * [Exercise 1: Requirements](exercise_1.md)
+* [Exercise 2: Structure of GreenhouseDT](exercise_2.md)
+* [Exercise 3: Purpose and Analytics of GreenhouseDT](exercise_3.md)
+
+### Section 4:
+* [Exercise 4: Refinement of Requirements](exercise_4.md)
+* [Exercise 5: MAPE-K](exercise_5.md)
+* [Exercise 6: Adjust the water controller](exercise_6.md)
