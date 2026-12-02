@@ -3,9 +3,15 @@
 ## Tasks: 
 Possible query 1: find digital components for which the stored
 configuration contains no explicitly recorded reads_from connection.
+```
+query1(x) = Digital_component(x) and not (exists y: reads_from(x,y) and Endpoint(y)) 
+```
 
 Possible query 2: find sensors for which the stored configuration
 contains no explicitly recorded observes relation to a plant.
+```
+query2(x) = Sensor(x) and not (exists y: observes(x,y) and Plant(y))
+```
 
 These are schematic, data-oriented examples; use predicates from the
 selected signature and ensure neither defect is already ruled out
